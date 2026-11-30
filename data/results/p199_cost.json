@@ -1,0 +1,1976 @@
+{
+  "protocol": "plan/199",
+  "groups": {
+    "bench/9b": {
+      "requests": 62,
+      "sampled_requests": 64,
+      "extraction": {
+        "latency_s": {
+          "n": 62,
+          "mean": 1.392855417163622,
+          "median": 1.2927258601412177,
+          "p95": 2.5392106180079255
+        },
+        "calls": {
+          "n": 62,
+          "mean": 1,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "prompt_tokens": {
+          "n": 62,
+          "mean": 2035.225806451613,
+          "median": 1870.5,
+          "p95": 4610.499999999997
+        },
+        "completion_tokens": {
+          "n": 62,
+          "mean": 34.45161290322581,
+          "median": 32.5,
+          "p95": 56.699999999999974
+        },
+        "reasoning_tokens": {
+          "n": 62,
+          "mean": 0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "cached_tokens": {
+          "n": 62,
+          "mean": 0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      },
+      "methods": {
+        "exact": {
+          "check_s": {
+            "n": 62,
+            "mean": 0.016801685184961366,
+            "median": 0.010298692621290684,
+            "p95": 0.036444277688860854
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 1.4096571023485833,
+            "median": 1.302483519539237,
+            "p95": 2.5510204378515455
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 2035.225806451613,
+            "median": 1870.5,
+            "p95": 4610.499999999997
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 34.45161290322581,
+            "median": 32.5,
+            "p95": 56.699999999999974
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "null": 62
+          }
+        },
+        "execution": {
+          "check_s": {
+            "n": 62,
+            "mean": 0.01812205670942222,
+            "median": 0.009972373023629189,
+            "p95": 0.05280267000198358
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 1.4109774738730443,
+            "median": 1.3032619906589389,
+            "p95": 2.5582156609743807
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 2035.225806451613,
+            "median": 1870.5,
+            "p95": 4610.499999999997
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 34.45161290322581,
+            "median": 32.5,
+            "p95": 56.699999999999974
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "null": 62
+          }
+        },
+        "judge_shown": {
+          "check_s": {
+            "n": 62,
+            "mean": 0.25156574026351014,
+            "median": 0.23041534703224897,
+            "p95": 0.4188912937417622
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 1.6444211574271321,
+            "median": 1.5250792801380157,
+            "p95": 2.8494340992532647
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1.9838709677419355,
+            "median": 2.0,
+            "p95": 2.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 2905.048387096774,
+            "median": 2585.5,
+            "p95": 6445.799999999999
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 38.83870967741935,
+            "median": 37.5,
+            "p95": 60.699999999999974
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 869.8225806451613,
+            "median": 638.5,
+            "p95": 2252.699999999997
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 4.387096774193548,
+            "median": 4.0,
+            "p95": 5.0
+          },
+          "decided_by": {
+            "null": 62
+          }
+        },
+        "direct": {
+          "check_s": {
+            "n": 62,
+            "mean": 0.2543025193135104,
+            "median": 0.23194649908691645,
+            "p95": 0.44566556029021687
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 0.2543025193135104,
+            "median": 0.23194649908691645,
+            "p95": 0.44566556029021687
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 816.3709677419355,
+            "median": 577.5,
+            "p95": 2187.349999999997
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 4.629032258064516,
+            "median": 5.0,
+            "p95": 5.0
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 816.3709677419355,
+            "median": 577.5,
+            "p95": 2187.349999999997
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 4.629032258064516,
+            "median": 5.0,
+            "p95": 5.0
+          },
+          "decided_by": {
+            "null": 62
+          }
+        },
+        "write_then_judge": {
+          "check_s": {
+            "n": 62,
+            "mean": 13.144862497826256,
+            "median": 11.519077052362263,
+            "p95": 28.779317097086434
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 13.144862497826256,
+            "median": 11.519077052362263,
+            "p95": 28.779317097086434
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 902.3709677419355,
+            "median": 663.5,
+            "p95": 2273.349999999997
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 398.48387096774195,
+            "median": 349.0,
+            "p95": 878.4499999999991
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 902.3709677419355,
+            "median": 663.5,
+            "p95": 2273.349999999997
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 398.48387096774195,
+            "median": 349.0,
+            "p95": 878.4499999999991
+          },
+          "decided_by": {
+            "null": 62
+          }
+        },
+        "specdb": {
+          "check_s": {
+            "n": 62,
+            "mean": 0.6459697631578292,
+            "median": 0.15523938462138176,
+            "p95": 2.557584249600768
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 2.038825180321451,
+            "median": 1.5309771606698632,
+            "p95": 3.9833855596370995
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 2035.225806451613,
+            "median": 1870.5,
+            "p95": 4610.499999999997
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 34.45161290322581,
+            "median": 32.5,
+            "p95": 56.699999999999974
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "bounded_sat": 5,
+            "ir_structural": 34,
+            "ir_symbolic": 16,
+            "candidate_invalid": 1,
+            "intent_invalid": 1,
+            "insert_witness": 1,
+            "intent_extract_fail": 1,
+            "intent_execution_fallback": 3
+          }
+        },
+        "reference_contract": {
+          "check_s": {
+            "n": 62,
+            "mean": 0.6340524600217899,
+            "median": 0.22892133332788944,
+            "p95": 3.1591204275377036
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 0.6340524600217899,
+            "median": 0.22892133332788944,
+            "p95": 3.1591204275377036
+          },
+          "calls": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "bounded_sat": 5,
+            "ir_structural": 35,
+            "ir_symbolic": 16,
+            "candidate_invalid": 1,
+            "insert_witness": 1,
+            "ir_insert": 1,
+            "intent_execution_fallback": 3
+          }
+        }
+      }
+    },
+    "prog/9b": {
+      "requests": 64,
+      "sampled_requests": 64,
+      "extraction": {
+        "latency_s": {
+          "n": 64,
+          "mean": 2.223781287757447,
+          "median": 2.061512466520071,
+          "p95": 3.6243808808736495
+        },
+        "calls": {
+          "n": 64,
+          "mean": 1,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "prompt_tokens": {
+          "n": 64,
+          "mean": 1027.0625,
+          "median": 807.5,
+          "p95": 2352.199999999996
+        },
+        "completion_tokens": {
+          "n": 64,
+          "mean": 63.40625,
+          "median": 59.5,
+          "p95": 108.24999999999997
+        },
+        "reasoning_tokens": {
+          "n": 64,
+          "mean": 0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "cached_tokens": {
+          "n": 64,
+          "mean": 0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      },
+      "methods": {
+        "exact": {
+          "check_s": {
+            "n": 64,
+            "mean": 0.03487618252984248,
+            "median": 0.021173429675400257,
+            "p95": 0.08279698314145204
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 2.2586574702872895,
+            "median": 2.0931481774896383,
+            "p95": 3.643901321385055
+          },
+          "calls": {
+            "n": 64,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 1027.0625,
+            "median": 807.5,
+            "p95": 2352.199999999996
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 63.40625,
+            "median": 59.5,
+            "p95": 108.24999999999997
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "null": 64
+          }
+        },
+        "execution": {
+          "check_s": {
+            "n": 64,
+            "mean": 0.14022709929849952,
+            "median": 0.0764077752828598,
+            "p95": 0.49403484221547816
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 2.3640083870559465,
+            "median": 2.179783917032182,
+            "p95": 3.70749234277755
+          },
+          "calls": {
+            "n": 64,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 1027.0625,
+            "median": 807.5,
+            "p95": 2352.199999999996
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 63.40625,
+            "median": 59.5,
+            "p95": 108.24999999999997
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "null": 64
+          }
+        },
+        "judge_shown": {
+          "check_s": {
+            "n": 64,
+            "mean": 0.26489793331711553,
+            "median": 0.24584637489169836,
+            "p95": 0.4161945706233379
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 2.4886792210745625,
+            "median": 2.3150431783869863,
+            "p95": 3.8667049519717684
+          },
+          "calls": {
+            "n": 64,
+            "mean": 2,
+            "median": 2.0,
+            "p95": 2.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 1941.265625,
+            "median": 1536.0,
+            "p95": 4579.9499999999925
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 68.0625,
+            "median": 64.0,
+            "p95": 113.24999999999997
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 914.203125,
+            "median": 729.5,
+            "p95": 2225.199999999996
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 4.65625,
+            "median": 5.0,
+            "p95": 5.0
+          },
+          "decided_by": {
+            "null": 64
+          }
+        },
+        "direct": {
+          "check_s": {
+            "n": 64,
+            "mean": 0.26275864598574117,
+            "median": 0.2379569848999381,
+            "p95": 0.4104953614063557
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 0.26275864598574117,
+            "median": 0.2379569848999381,
+            "p95": 0.4104953614063557
+          },
+          "calls": {
+            "n": 64,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 822.34375,
+            "median": 630.0,
+            "p95": 2148.3499999999963
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 4.8125,
+            "median": 5.0,
+            "p95": 5.0
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 822.34375,
+            "median": 630.0,
+            "p95": 2148.3499999999963
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 4.8125,
+            "median": 5.0,
+            "p95": 5.0
+          },
+          "decided_by": {
+            "null": 64
+          }
+        },
+        "write_then_judge": {
+          "check_s": {
+            "n": 64,
+            "mean": 22.075021419121185,
+            "median": 17.911491853184998,
+            "p95": 49.307077057473364
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 22.075021419121185,
+            "median": 17.911491853184998,
+            "p95": 49.307077057473364
+          },
+          "calls": {
+            "n": 64,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 908.34375,
+            "median": 716.0,
+            "p95": 2234.3499999999963
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 671.078125,
+            "median": 548.5,
+            "p95": 1500.0
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 908.34375,
+            "median": 716.0,
+            "p95": 2234.3499999999963
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 671.078125,
+            "median": 548.5,
+            "p95": 1500.0
+          },
+          "decided_by": {
+            "null": 64
+          }
+        },
+        "specdb": {
+          "check_s": {
+            "n": 64,
+            "mean": 0.17675248079467565,
+            "median": 0.026825440116226673,
+            "p95": 0.861057069152592
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 2.4005337685521226,
+            "median": 2.153753171674907,
+            "p95": 3.8319975046440957
+          },
+          "calls": {
+            "n": 64,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 1027.0625,
+            "median": 807.5,
+            "p95": 2352.199999999996
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 63.40625,
+            "median": 59.5,
+            "p95": 108.24999999999997
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "program_symbolic": 49,
+            "program_bounded_witness": 11,
+            "candidate_invalid": 1,
+            "execution": 3
+          }
+        },
+        "reference_contract": {
+          "check_s": {
+            "n": 64,
+            "mean": 0.1651109809463378,
+            "median": 0.0271149268373847,
+            "p95": 0.8512565499171606
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 0.1651109809463378,
+            "median": 0.0271149268373847,
+            "p95": 0.8512565499171606
+          },
+          "calls": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "program_symbolic": 49,
+            "program_bounded_witness": 11,
+            "candidate_invalid": 1,
+            "execution": 3
+          }
+        }
+      }
+    },
+    "bench/g6": {
+      "requests": 62,
+      "sampled_requests": 64,
+      "extraction": {
+        "latency_s": {
+          "n": 62,
+          "mean": 1.2578767845407128,
+          "median": 1.240966479294002,
+          "p95": 1.6403326173312962
+        },
+        "calls": {
+          "n": 62,
+          "mean": 1,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "prompt_tokens": {
+          "n": 62,
+          "mean": 1821.758064516129,
+          "median": 1685.5,
+          "p95": 4116.249999999999
+        },
+        "completion_tokens": {
+          "n": 62,
+          "mean": 68.62903225806451,
+          "median": 62.0,
+          "p95": 117.29999999999994
+        },
+        "reasoning_tokens": {
+          "n": 62,
+          "mean": 30.225806451612904,
+          "median": 22.5,
+          "p95": 73.69999999999997
+        },
+        "cached_tokens": {
+          "n": 62,
+          "mean": 0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      },
+      "methods": {
+        "exact": {
+          "check_s": {
+            "n": 62,
+            "mean": 0.016293541798668522,
+            "median": 0.009741691872477531,
+            "p95": 0.03423731187358497
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 1.2741703263393813,
+            "median": 1.2447619289159775,
+            "p95": 1.6532335130497813
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 1821.758064516129,
+            "median": 1685.5,
+            "p95": 4116.249999999999
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 68.62903225806451,
+            "median": 62.0,
+            "p95": 117.29999999999994
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 30.225806451612904,
+            "median": 22.5,
+            "p95": 73.69999999999997
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "null": 62
+          }
+        },
+        "execution": {
+          "check_s": {
+            "n": 62,
+            "mean": 0.01515205432811091,
+            "median": 0.00874994695186615,
+            "p95": 0.05250968597829335
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 1.2730288388688238,
+            "median": 1.2452723225578666,
+            "p95": 1.6494274514727294
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 1821.758064516129,
+            "median": 1685.5,
+            "p95": 4116.249999999999
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 68.62903225806451,
+            "median": 62.0,
+            "p95": 117.29999999999994
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 30.225806451612904,
+            "median": 22.5,
+            "p95": 73.69999999999997
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "null": 62
+          }
+        },
+        "judge_shown": {
+          "check_s": {
+            "n": 62,
+            "mean": 1.0512220821373406,
+            "median": 0.8381656724959612,
+            "p95": 2.0858141324482853
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 2.3090988666780534,
+            "median": 2.1119530694559216,
+            "p95": 3.405996629502624
+          },
+          "calls": {
+            "n": 62,
+            "mean": 2,
+            "median": 2.0,
+            "p95": 2.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 2611.564516129032,
+            "median": 2311.0,
+            "p95": 5897.6
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 124.79032258064517,
+            "median": 98.5,
+            "p95": 240.8499999999999
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 74.91935483870968,
+            "median": 49.0,
+            "p95": 202.39999999999986
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 789.8064516129032,
+            "median": 569.0,
+            "p95": 2024.0499999999975
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 56.16129032258065,
+            "median": 32.0,
+            "p95": 179.94999999999982
+          },
+          "decided_by": {
+            "null": 62
+          }
+        },
+        "direct": {
+          "check_s": {
+            "n": 62,
+            "mean": 1.4335431070217202,
+            "median": 1.1750134536996484,
+            "p95": 2.195175649318844
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 1.4335431070217202,
+            "median": 1.1750134536996484,
+            "p95": 2.195175649318844
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 729.5483870967741,
+            "median": 505.5,
+            "p95": 1962.5499999999975
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 75.91935483870968,
+            "median": 52.0,
+            "p95": 161.14999999999984
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 63.354838709677416,
+            "median": 40.0,
+            "p95": 148.19999999999985
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 729.5483870967741,
+            "median": 505.5,
+            "p95": 1962.5499999999975
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 75.91935483870968,
+            "median": 52.0,
+            "p95": 161.14999999999984
+          },
+          "decided_by": {
+            "null": 62
+          }
+        },
+        "write_then_judge": {
+          "check_s": {
+            "n": 62,
+            "mean": 2.9195582351437017,
+            "median": 2.4641903154551983,
+            "p95": 4.434038603492081
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 2.9195582351437017,
+            "median": 2.4641903154551983,
+            "p95": 4.434038603492081
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 812.5483870967741,
+            "median": 588.5,
+            "p95": 2045.5499999999975
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 221.74193548387098,
+            "median": 178.5,
+            "p95": 390.6499999999997
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 131.2741935483871,
+            "median": 89.0,
+            "p95": 295.6499999999997
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 812.5483870967741,
+            "median": 588.5,
+            "p95": 2045.5499999999975
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 221.74193548387098,
+            "median": 178.5,
+            "p95": 390.6499999999997
+          },
+          "decided_by": {
+            "null": 62
+          }
+        },
+        "specdb": {
+          "check_s": {
+            "n": 62,
+            "mean": 0.6188724412012004,
+            "median": 0.13167821429669857,
+            "p95": 2.8501975281164045
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 1.8767492257419132,
+            "median": 1.5415043449029326,
+            "p95": 4.099684898555278
+          },
+          "calls": {
+            "n": 62,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 1821.758064516129,
+            "median": 1685.5,
+            "p95": 4116.249999999999
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 68.62903225806451,
+            "median": 62.0,
+            "p95": 117.29999999999994
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 30.225806451612904,
+            "median": 22.5,
+            "p95": 73.69999999999997
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "bounded_sat": 5,
+            "ir_structural": 33,
+            "ir_symbolic": 18,
+            "candidate_invalid": 1,
+            "insert_witness": 1,
+            "ir_insert": 1,
+            "intent_execution_fallback": 3
+          }
+        },
+        "reference_contract": {
+          "check_s": {
+            "n": 62,
+            "mean": 0.5781802370423271,
+            "median": 0.11774006765335798,
+            "p95": 2.4778465047478666
+          },
+          "total_s": {
+            "n": 62,
+            "mean": 0.5781802370423271,
+            "median": 0.11774006765335798,
+            "p95": 2.4778465047478666
+          },
+          "calls": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "prompt_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "completion_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "reasoning_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 62,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "bounded_sat": 5,
+            "ir_structural": 35,
+            "ir_symbolic": 16,
+            "candidate_invalid": 1,
+            "insert_witness": 1,
+            "ir_insert": 1,
+            "intent_execution_fallback": 3
+          }
+        }
+      }
+    },
+    "prog/g6": {
+      "requests": 64,
+      "sampled_requests": 64,
+      "extraction": {
+        "latency_s": {
+          "n": 64,
+          "mean": 1.6746824128204025,
+          "median": 1.5628260765224695,
+          "p95": 2.276862527243792
+        },
+        "calls": {
+          "n": 64,
+          "mean": 1,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "prompt_tokens": {
+          "n": 64,
+          "mean": 941.5,
+          "median": 749.0,
+          "p95": 2132.5999999999967
+        },
+        "completion_tokens": {
+          "n": 64,
+          "mean": 113.96875,
+          "median": 99.5,
+          "p95": 198.64999999999984
+        },
+        "reasoning_tokens": {
+          "n": 64,
+          "mean": 47.8125,
+          "median": 39.5,
+          "p95": 96.09999999999997
+        },
+        "cached_tokens": {
+          "n": 64,
+          "mean": 0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      },
+      "methods": {
+        "exact": {
+          "check_s": {
+            "n": 64,
+            "mean": 0.034410410589771345,
+            "median": 0.021643677726387978,
+            "p95": 0.07454298585653299
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 1.7090928234101739,
+            "median": 1.5903203217312694,
+            "p95": 2.31775391222909
+          },
+          "calls": {
+            "n": 64,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 941.5,
+            "median": 749.0,
+            "p95": 2132.5999999999967
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 113.96875,
+            "median": 99.5,
+            "p95": 198.64999999999984
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 47.8125,
+            "median": 39.5,
+            "p95": 96.09999999999997
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "null": 64
+          }
+        },
+        "execution": {
+          "check_s": {
+            "n": 64,
+            "mean": 0.16090887470636517,
+            "median": 0.0796585064381361,
+            "p95": 0.47187802959233505
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 1.8355912875267677,
+            "median": 1.6982376547530293,
+            "p95": 2.581915325578302
+          },
+          "calls": {
+            "n": 64,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 941.5,
+            "median": 749.0,
+            "p95": 2132.5999999999967
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 113.96875,
+            "median": 99.5,
+            "p95": 198.64999999999984
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 47.8125,
+            "median": 39.5,
+            "p95": 96.09999999999997
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "null": 64
+          }
+        },
+        "judge_shown": {
+          "check_s": {
+            "n": 64,
+            "mean": 1.8464208923687693,
+            "median": 1.0267959954217076,
+            "p95": 5.204188550636168
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 3.521103305189172,
+            "median": 2.7631142614409328,
+            "p95": 7.254528759792443
+          },
+          "calls": {
+            "n": 64,
+            "mean": 2,
+            "median": 2.0,
+            "p95": 2.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 1761.46875,
+            "median": 1394.5,
+            "p95": 4136.899999999993
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 262.109375,
+            "median": 172.0,
+            "p95": 660.3499999999992
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 183.375,
+            "median": 91.5,
+            "p95": 591.1499999999993
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 819.96875,
+            "median": 645.5,
+            "p95": 2001.7499999999968
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 148.140625,
+            "median": 56.5,
+            "p95": 516.1999999999997
+          },
+          "decided_by": {
+            "null": 64
+          }
+        },
+        "direct": {
+          "check_s": {
+            "n": 64,
+            "mean": 2.3309379837301094,
+            "median": 1.608373031951487,
+            "p95": 5.395414462499318
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 2.3309379837301094,
+            "median": 1.608373031951487,
+            "p95": 5.395414462499318
+          },
+          "calls": {
+            "n": 64,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 733.65625,
+            "median": 555.0,
+            "p95": 1924.8499999999967
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 167.328125,
+            "median": 83.0,
+            "p95": 514.6999999999996
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 154.4375,
+            "median": 70.5,
+            "p95": 502.69999999999965
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 733.65625,
+            "median": 555.0,
+            "p95": 1924.8499999999967
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 167.328125,
+            "median": 83.0,
+            "p95": 514.6999999999996
+          },
+          "decided_by": {
+            "null": 64
+          }
+        },
+        "write_then_judge": {
+          "check_s": {
+            "n": 64,
+            "mean": 7.462862102169311,
+            "median": 3.8198320912197232,
+            "p95": 40.66141550568847
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 7.462862102169311,
+            "median": 3.8198320912197232,
+            "p95": 40.66141550568847
+          },
+          "calls": {
+            "n": 64,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 816.65625,
+            "median": 638.0,
+            "p95": 2007.8499999999967
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 662.796875,
+            "median": 303.5,
+            "p95": 3990.949999999983
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 537.625,
+            "median": 178.5,
+            "p95": 3788.299999999984
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 816.65625,
+            "median": 638.0,
+            "p95": 2007.8499999999967
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 662.796875,
+            "median": 303.5,
+            "p95": 3990.949999999983
+          },
+          "decided_by": {
+            "null": 64
+          }
+        },
+        "specdb": {
+          "check_s": {
+            "n": 64,
+            "mean": 0.24203669335111044,
+            "median": 0.029703231528401375,
+            "p95": 1.1267385385930522
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 1.916719106171513,
+            "median": 1.6768117537721992,
+            "p95": 3.148681304324417
+          },
+          "calls": {
+            "n": 64,
+            "mean": 1,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 941.5,
+            "median": 749.0,
+            "p95": 2132.5999999999967
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 113.96875,
+            "median": 99.5,
+            "p95": 198.64999999999984
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 47.8125,
+            "median": 39.5,
+            "p95": 96.09999999999997
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "program_symbolic": 49,
+            "program_bounded_witness": 11,
+            "candidate_invalid": 1,
+            "execution": 3
+          }
+        },
+        "reference_contract": {
+          "check_s": {
+            "n": 64,
+            "mean": 0.2755314218229614,
+            "median": 0.028174156323075294,
+            "p95": 1.651111528370525
+          },
+          "total_s": {
+            "n": 64,
+            "mean": 0.2755314218229614,
+            "median": 0.028174156323075294,
+            "p95": 1.651111528370525
+          },
+          "calls": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "prompt_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "completion_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "reasoning_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "cached_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_prompt_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "check_completion_tokens": {
+            "n": 64,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0.0
+          },
+          "decided_by": {
+            "program_symbolic": 49,
+            "program_bounded_witness": 11,
+            "candidate_invalid": 1,
+            "execution": 3
+          }
+        }
+      }
+    }
+  },
+  "failures": [
+    {
+      "dataset": "bench",
+      "model": "qwen3.5-9b",
+      "task_id": "v6_ins_temporal_0006__cand_llama8b_s0",
+      "error": "LLMError: http://localhost:8003 qwen3.5-9b: HTTPError: HTTP Error 400: Bad Request {\"error\":{\"message\":\"This model's maximum context length is 65536 tokens. However, you requested 500 output tokens and your prompt contains at least 65037 input tokens, for a total of at least 65537 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (param"
+    },
+    {
+      "dataset": "bench",
+      "model": "qwen3.5-9b",
+      "task_id": "v6_ins_multirow_0005__mut_payload",
+      "error": "LLMError: http://localhost:8003 qwen3.5-9b: HTTPError: HTTP Error 400: Bad Request {\"error\":{\"message\":\"This model's maximum context length is 65536 tokens. However, you requested 500 output tokens and your prompt contains at least 65037 input tokens, for a total of at least 65537 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (param"
+    }
+  ],
+  "runs": {
+    "9b": {
+      "stage": "measure",
+      "tag": "9b",
+      "n": 64,
+      "seed": 199,
+      "jobs": 1,
+      "model": "qwen3.5-9b",
+      "url": "http://localhost:8003",
+      "cpu": "x86_64",
+      "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+      "started": "2026-11-21T11:31:29Z",
+      "revision": "e5d214402ef06f39d7985dabb37373ba21bcd19a",
+      "releases": {
+        "bench": "49551015875c8ed38979f09b12b6e5a64da7c722ef6c38f5b1a077584ac87528",
+        "prog": "225c001118b2bfdb807555b74c5c108afde1e09bd045998f1e2caaa6541870b5"
+      },
+      "config": {
+        "ir_surface": "sql",
+        "clause_unknown": "strict",
+        "extractor_insert_grammar": true,
+        "extractor_anchors": false,
+        "extractor_anchors_ext": false,
+        "extractor_guided": false,
+        "extractor_guided_fitted": false,
+        "extractor_staged": false,
+        "extractor_decomposed": false,
+        "skip_ref": true,
+        "extended_tier": true,
+        "canon_literals": false,
+        "ground_columns": true,
+        "ground_autopk": false,
+        "fail_closed_unknown_col": false,
+        "insert_intent_projection": false,
+        "state_equiv": false,
+        "fact_equiv": false,
+        "justified_alignment": false,
+        "ja_pass_guard": false,
+        "exec_fallback": "synth",
+        "exec_rows": 200
+      }
+    },
+    "g6": {
+      "stage": "measure",
+      "tag": "g6",
+      "n": 64,
+      "seed": 199,
+      "jobs": 4,
+      "model": "gpt-6-luna",
+      "url": "https://api.openai.com",
+      "cpu": "x86_64",
+      "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+      "started": "2026-11-21T11:24:27Z",
+      "revision": "d7bb05b30de3f249872563cf2f5479d524cb1f75",
+      "releases": {
+        "bench": "49551015875c8ed38979f09b12b6e5a64da7c722ef6c38f5b1a077584ac87528",
+        "prog": "225c001118b2bfdb807555b74c5c108afde1e09bd045998f1e2caaa6541870b5"
+      },
+      "config": {
+        "ir_surface": "sql",
+        "clause_unknown": "strict",
+        "extractor_insert_grammar": true,
+        "extractor_anchors": false,
+        "extractor_anchors_ext": false,
+        "extractor_guided": false,
+        "extractor_guided_fitted": false,
+        "extractor_staged": false,
+        "extractor_decomposed": false,
+        "skip_ref": true,
+        "extended_tier": true,
+        "canon_literals": false,
+        "ground_columns": true,
+        "ground_autopk": false,
+        "fail_closed_unknown_col": false,
+        "insert_intent_projection": false,
+        "state_equiv": false,
+        "fact_equiv": false,
+        "justified_alignment": false,
+        "ja_pass_guard": false,
+        "exec_fallback": "synth",
+        "exec_rows": 200
+      }
+    }
+  },
+  "complete": true,
+  "excluded_pairs": {
+    "bench": [
+      "v6_ins_multirow_0005__mut_payload",
+      "v6_ins_temporal_0006__cand_llama8b_s0"
+    ],
+    "prog": []
+  }
+}

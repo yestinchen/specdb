@@ -1,0 +1,851 @@
+{
+ "protocol": "plan/209",
+ "settings": {
+  "bench/ref": {
+   "pairs": 9850,
+   "replayed": 9850,
+   "blocked_without_comparison": 0,
+   "verdict_changed": 0,
+   "check_changed": 1,
+   "total_s": {
+    "n": 9850,
+    "median": 0.01765052229166031,
+    "p95": 0.6997986044734716,
+    "max": 4.4392471592873335,
+    "mean": 0.14086322985551683,
+    "sum": 1387.5028140768409
+   },
+   "checks": {
+    "preparation": {
+     "reached": 9850,
+     "decided": 0,
+     "time_s": {
+      "n": 9850,
+      "median": 0.004877,
+      "p95": 0.636196,
+      "max": 4.434803,
+      "mean": 0.11180895411167507,
+      "sum": 1101.3181979999995
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "INSERT and row-local symbolic checks": {
+     "reached": 9800,
+     "decided": 8441,
+     "time_s": {
+      "n": 9800,
+      "median": 0.008739,
+      "p95": 0.034452,
+      "max": 0.625651,
+      "mean": 0.012430326938775497,
+      "sum": 121.81720399999986
+     },
+     "queries": 4273,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 4273,
+      "median": 0.29,
+      "p95": 3.94,
+      "max": 29.86,
+      "mean": 1.1140931429908738,
+      "sum": 4760.520000000004
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "symbolic checking with limited rows": {
+     "reached": 1565,
+     "decided": 509,
+     "time_s": {
+      "n": 1565,
+      "median": 0.01408,
+      "p95": 0.26726,
+      "max": 2.150854,
+      "mean": 0.07358064281150152,
+      "sum": 115.15370599999989
+     },
+     "queries": 2221,
+     "limit_hit": 5,
+     "limit_why": {
+      "timeout": 5
+     },
+     "query_ms": {
+      "n": 2221,
+      "median": 0.48,
+      "p95": 16.74,
+      "max": 1003.53,
+      "mean": 8.140941017559657,
+      "sum": 18081.03
+     },
+     "pairs_with_limit_hit": 3
+    },
+    "execution check": {
+     "reached": 900,
+     "decided": 900,
+     "time_s": {
+      "n": 900,
+      "median": 0.034912,
+      "p95": 0.154151,
+      "max": 0.573273,
+      "mean": 0.054627351111111104,
+      "sum": 49.164615999999995
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    }
+   },
+   "meta": {
+    "setting": "bench/ref",
+    "jobs": 8,
+    "pairs": 9850,
+    "replayed": 9850,
+    "verdict_same": 9850,
+    "host": "csp235",
+    "cpu": "x86_64",
+    "loadavg_end": [
+     8.8857421875,
+     8.62158203125,
+     10.8173828125
+    ],
+    "git": {
+     "commit": "4683a75f89618916ea09d21e396b3bbbbb7b072b",
+     "dirty": true
+    },
+    "wall_s": 175.5
+   },
+   "by_decider": {
+    "symbolic checks": {
+     "n": 8950,
+     "median": 0.016178010031580925,
+     "p95": 0.703967859968543,
+     "max": 4.4392471592873335,
+     "mean": 0.13888984365399157,
+     "sum": 1243.0641007032245
+    },
+    "execution check": {
+     "n": 900,
+     "median": 0.07192840427160263,
+     "p95": 0.5387589000165462,
+     "max": 4.032568350434303,
+     "mean": 0.16048745930401814,
+     "sum": 144.43871337361634
+    }
+   }
+  },
+  "bench/9b": {
+   "pairs": 9850,
+   "replayed": 9828,
+   "blocked_without_comparison": 133,
+   "verdict_changed": 0,
+   "check_changed": 1,
+   "total_s": {
+    "n": 9828,
+    "median": 0.017785366624593735,
+    "p95": 0.6959864534437656,
+    "max": 5.069861343130469,
+    "mean": 0.13937119455283337,
+    "sum": 1369.7401000652462
+   },
+   "checks": {
+    "preparation": {
+     "reached": 9828,
+     "decided": 0,
+     "time_s": {
+      "n": 9828,
+      "median": 0.004944,
+      "p95": 0.639799,
+      "max": 5.064915,
+      "mean": 0.11035727726902719,
+      "sum": 1084.5913209999992
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "INSERT and row-local symbolic checks": {
+     "reached": 9667,
+     "decided": 8275,
+     "time_s": {
+      "n": 9667,
+      "median": 0.008926,
+      "p95": 0.034744,
+      "max": 0.46388300000000005,
+      "mean": 0.012655506051515466,
+      "sum": 122.34077700000002
+     },
+     "queries": 4256,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 4256,
+      "median": 0.31,
+      "p95": 3.9,
+      "max": 40.79,
+      "mean": 1.1494736842105255,
+      "sum": 4892.159999999996
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "symbolic checking with limited rows": {
+     "reached": 1579,
+     "decided": 510,
+     "time_s": {
+      "n": 1579,
+      "median": 0.013361,
+      "p95": 0.271329,
+      "max": 2.152739,
+      "mean": 0.0724331804939835,
+      "sum": 114.37199199999995
+     },
+     "queries": 2161,
+     "limit_hit": 6,
+     "limit_why": {
+      "timeout": 6
+     },
+     "query_ms": {
+      "n": 2161,
+      "median": 0.49,
+      "p95": 17.64,
+      "max": 1004.62,
+      "mean": 8.353206848681168,
+      "sum": 18051.280000000002
+     },
+     "pairs_with_limit_hit": 3
+    },
+    "execution check": {
+     "reached": 932,
+     "decided": 932,
+     "time_s": {
+      "n": 932,
+      "median": 0.033215,
+      "p95": 0.137211,
+      "max": 0.59347,
+      "mean": 0.05191406008583689,
+      "sum": 48.38390399999998
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    }
+   },
+   "meta": {
+    "setting": "bench/9b",
+    "jobs": 8,
+    "pairs": 9850,
+    "replayed": 9828,
+    "verdict_same": 9828,
+    "host": "csp235",
+    "cpu": "x86_64",
+    "loadavg_end": [
+     8.92822265625,
+     8.84765625,
+     10.52099609375
+    ],
+    "git": {
+     "commit": "4683a75f89618916ea09d21e396b3bbbbb7b072b",
+     "dirty": true
+    },
+    "wall_s": 174.8
+   },
+   "by_decider": {
+    "symbolic checks": {
+     "n": 8896,
+     "median": 0.016181817278265953,
+     "p95": 0.6943731140345335,
+     "max": 5.069861343130469,
+     "mean": 0.13447133604882675,
+     "sum": 1196.2570054903626
+    },
+    "execution check": {
+     "n": 932,
+     "median": 0.06844934448599815,
+     "p95": 0.6581627056002617,
+     "max": 4.37949438020587,
+     "mean": 0.18614065941511113,
+     "sum": 173.48309457488358
+    }
+   }
+  },
+  "bench/g6": {
+   "pairs": 9850,
+   "replayed": 9846,
+   "blocked_without_comparison": 10,
+   "verdict_changed": 0,
+   "check_changed": 0,
+   "total_s": {
+    "n": 9846,
+    "median": 0.017843831330537796,
+    "p95": 0.7125940211117268,
+    "max": 4.597555315122008,
+    "mean": 0.14452977955024277,
+    "sum": 1423.0402094516903
+   },
+   "checks": {
+    "preparation": {
+     "reached": 9846,
+     "decided": 0,
+     "time_s": {
+      "n": 9846,
+      "median": 0.004964,
+      "p95": 0.656425,
+      "max": 4.592948,
+      "mean": 0.11462033099735934,
+      "sum": 1128.5517790000001
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "INSERT and row-local symbolic checks": {
+     "reached": 9790,
+     "decided": 8414,
+     "time_s": {
+      "n": 9790,
+      "median": 0.008798,
+      "p95": 0.034607,
+      "max": 0.619579,
+      "mean": 0.012552550663942796,
+      "sum": 122.88947099999997
+     },
+     "queries": 4256,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 4256,
+      "median": 0.3,
+      "p95": 4.08,
+      "max": 43.08,
+      "mean": 1.1448496240601496,
+      "sum": 4872.479999999997
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "symbolic checking with limited rows": {
+     "reached": 1581,
+     "decided": 515,
+     "time_s": {
+      "n": 1581,
+      "median": 0.014562,
+      "p95": 0.273164,
+      "max": 2.152087,
+      "mean": 0.07614646489563567,
+      "sum": 120.387561
+     },
+     "queries": 2262,
+     "limit_hit": 6,
+     "limit_why": {
+      "timeout": 6
+     },
+     "query_ms": {
+      "n": 2262,
+      "median": 0.48,
+      "p95": 17.1,
+      "max": 1003.73,
+      "mean": 8.378974358974357,
+      "sum": 18953.239999999998
+     },
+     "pairs_with_limit_hit": 3
+    },
+    "execution check": {
+     "reached": 911,
+     "decided": 911,
+     "time_s": {
+      "n": 911,
+      "median": 0.035521,
+      "p95": 0.154322,
+      "max": 0.624352,
+      "mean": 0.05615872118551048,
+      "sum": 51.16059500000004
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    }
+   },
+   "meta": {
+    "setting": "bench/g6",
+    "jobs": 8,
+    "pairs": 9850,
+    "replayed": 9846,
+    "verdict_same": 9846,
+    "host": "csp235",
+    "cpu": "x86_64",
+    "loadavg_end": [
+     9.0869140625,
+     8.97900390625,
+     10.2685546875
+    ],
+    "git": {
+     "commit": "4683a75f89618916ea09d21e396b3bbbbb7b072b",
+     "dirty": true
+    },
+    "wall_s": 180.8
+   },
+   "by_decider": {
+    "symbolic checks": {
+     "n": 8935,
+     "median": 0.016319317743182182,
+     "p95": 0.711957024410367,
+     "max": 4.597555315122008,
+     "mean": 0.13972036920145997,
+     "sum": 1248.4014988150448
+    },
+    "execution check": {
+     "n": 911,
+     "median": 0.0745531115680933,
+     "p95": 0.739201994612813,
+     "max": 4.531953893601894,
+     "mean": 0.19170001167579095,
+     "sum": 174.63871063664556
+    }
+   }
+  },
+  "prog/ref": {
+   "pairs": 5164,
+   "replayed": 5164,
+   "blocked_without_comparison": 0,
+   "verdict_changed": 0,
+   "check_changed": 0,
+   "total_s": {
+    "n": 5164,
+    "median": 0.05456869676709175,
+    "p95": 1.5486912205815315,
+    "max": 4.916765600442886,
+    "mean": 0.31029058909361085,
+    "sum": 1602.3406020794064
+   },
+   "checks": {
+    "preparation": {
+     "reached": 5164,
+     "decided": 92,
+     "time_s": {
+      "n": 5164,
+      "median": 0.02105,
+      "p95": 1.418532,
+      "max": 4.071294,
+      "mean": 0.2630663824554608,
+      "sum": 1358.4747989999996
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "INSERT and row-local symbolic checks": {
+     "reached": 5057,
+     "decided": 4050,
+     "time_s": {
+      "n": 5057,
+      "median": 0.008511,
+      "p95": 0.026923,
+      "max": 0.103401,
+      "mean": 0.00982051591852879,
+      "sum": 49.66234900000009
+     },
+     "queries": 8155,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 8155,
+      "median": 0.14,
+      "p95": 2.66,
+      "max": 7.58,
+      "mean": 0.6115769466584925,
+      "sum": 4987.410000000006
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "symbolic checking with limited rows": {
+     "reached": 1007,
+     "decided": 683,
+     "time_s": {
+      "n": 1007,
+      "median": 0.046054,
+      "p95": 0.316618,
+      "max": 1.038515,
+      "mean": 0.08930122641509436,
+      "sum": 89.92633500000002
+     },
+     "queries": 2117,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 2117,
+      "median": 3.08,
+      "p95": 15.7,
+      "max": 107.21,
+      "mean": 5.018606518658481,
+      "sum": 10624.390000000003
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "execution check": {
+     "reached": 339,
+     "decided": 339,
+     "time_s": {
+      "n": 339,
+      "median": 0.202995,
+      "p95": 0.970579,
+      "max": 1.351654,
+      "mean": 0.3075265427728613,
+      "sum": 104.25149799999997
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    }
+   },
+   "meta": {
+    "setting": "prog/ref",
+    "jobs": 8,
+    "pairs": 5164,
+    "replayed": 5164,
+    "verdict_same": 5164,
+    "host": "csp235",
+    "cpu": "x86_64",
+    "loadavg_end": [
+     9.29638671875,
+     14.603515625,
+     13.72509765625
+    ],
+    "git": {
+     "commit": "1b2398a908f65ba16d0a8b60c1c7ec1b79f315d4",
+     "dirty": true
+    },
+    "wall_s": 203.4
+   },
+   "by_decider": {
+    "symbolic checks": {
+     "n": 4825,
+     "median": 0.04710097052156925,
+     "p95": 1.4537873640656471,
+     "max": 4.085696246474981,
+     "mean": 0.2785109898586965,
+     "sum": 1343.8155260682106
+    },
+    "execution check": {
+     "n": 339,
+     "median": 0.5066216643899679,
+     "p95": 1.9914537947624922,
+     "max": 4.916765600442886,
+     "mean": 0.762610843690843,
+     "sum": 258.5250760111958
+    }
+   }
+  },
+  "prog/9b": {
+   "pairs": 5164,
+   "replayed": 5153,
+   "blocked_without_comparison": 42,
+   "verdict_changed": 0,
+   "check_changed": 0,
+   "total_s": {
+    "n": 5153,
+    "median": 0.056892888620495796,
+    "p95": 1.5728228073567152,
+    "max": 4.8651686552912,
+    "mean": 0.3150674640165789,
+    "sum": 1623.542642077431
+   },
+   "checks": {
+    "preparation": {
+     "reached": 5153,
+     "decided": 87,
+     "time_s": {
+      "n": 5153,
+      "median": 0.023728,
+      "p95": 1.428108,
+      "max": 4.575037,
+      "mean": 0.26699394857364633,
+      "sum": 1375.8198169999996
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "INSERT and row-local symbolic checks": {
+     "reached": 5022,
+     "decided": 3984,
+     "time_s": {
+      "n": 5022,
+      "median": 0.008698,
+      "p95": 0.026308,
+      "max": 0.105359,
+      "mean": 0.009865678016726396,
+      "sum": 49.545434999999955
+     },
+     "queries": 8072,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 8072,
+      "median": 0.15,
+      "p95": 2.74,
+      "max": 9.4,
+      "mean": 0.6347571853320123,
+      "sum": 5123.760000000003
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "symbolic checking with limited rows": {
+     "reached": 1038,
+     "decided": 711,
+     "time_s": {
+      "n": 1038,
+      "median": 0.046259,
+      "p95": 0.303526,
+      "max": 1.088943,
+      "mean": 0.08693478131021194,
+      "sum": 90.238303
+     },
+     "queries": 2111,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 2111,
+      "median": 3.19,
+      "p95": 15.65,
+      "max": 105.49,
+      "mean": 5.150942681193743,
+      "sum": 10873.63999999999
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "execution check": {
+     "reached": 340,
+     "decided": 340,
+     "time_s": {
+      "n": 340,
+      "median": 0.211995,
+      "p95": 0.990971,
+      "max": 1.572371,
+      "mean": 0.31738981764705887,
+      "sum": 107.91253800000001
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    }
+   },
+   "meta": {
+    "setting": "prog/9b",
+    "jobs": 8,
+    "pairs": 5164,
+    "replayed": 5153,
+    "verdict_same": 5153,
+    "host": "csp235",
+    "cpu": "x86_64",
+    "loadavg_end": [
+     9.1357421875,
+     12.05908203125,
+     12.8876953125
+    ],
+    "git": {
+     "commit": "1b2398a908f65ba16d0a8b60c1c7ec1b79f315d4",
+     "dirty": true
+    },
+    "wall_s": 205.4
+   },
+   "by_decider": {
+    "symbolic checks": {
+     "n": 4813,
+     "median": 0.04961303435266018,
+     "p95": 1.4785925205796957,
+     "max": 4.575161349028349,
+     "mean": 0.28314803527432436,
+     "sum": 1362.791493775323
+    },
+    "execution check": {
+     "n": 340,
+     "median": 0.5076141487807035,
+     "p95": 1.993754057213664,
+     "max": 4.8651686552912,
+     "mean": 0.7669151420650236,
+     "sum": 260.75114830210805
+    }
+   }
+  },
+  "prog/g6": {
+   "pairs": 5164,
+   "replayed": 5154,
+   "blocked_without_comparison": 10,
+   "verdict_changed": 0,
+   "check_changed": 0,
+   "total_s": {
+    "n": 5154,
+    "median": 0.05813609063625336,
+    "p95": 1.6023314073681831,
+    "max": 4.886586071923375,
+    "mean": 0.31937415027563765,
+    "sum": 1646.0543705206364
+   },
+   "checks": {
+    "preparation": {
+     "reached": 5154,
+     "decided": 91,
+     "time_s": {
+      "n": 5154,
+      "median": 0.024253,
+      "p95": 1.436021,
+      "max": 4.271155,
+      "mean": 0.27189940919674055,
+      "sum": 1401.3695550000007
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "INSERT and row-local symbolic checks": {
+     "reached": 5048,
+     "decided": 4041,
+     "time_s": {
+      "n": 5048,
+      "median": 0.008639,
+      "p95": 0.027041,
+      "max": 0.102974,
+      "mean": 0.009970232765451656,
+      "sum": 50.32973499999996
+     },
+     "queries": 8168,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 8168,
+      "median": 0.14,
+      "p95": 2.83,
+      "max": 7.5,
+      "mean": 0.6426371204701313,
+      "sum": 5249.060000000033
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "symbolic checking with limited rows": {
+     "reached": 1007,
+     "decided": 685,
+     "time_s": {
+      "n": 1007,
+      "median": 0.046498,
+      "p95": 0.312655,
+      "max": 1.101651,
+      "mean": 0.08932541906653434,
+      "sum": 89.95069700000008
+     },
+     "queries": 2094,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 2094,
+      "median": 3.04,
+      "p95": 15.6,
+      "max": 105.77,
+      "mean": 5.0695272206303725,
+      "sum": 10615.59
+     },
+     "pairs_with_limit_hit": 0
+    },
+    "execution check": {
+     "reached": 337,
+     "decided": 337,
+     "time_s": {
+      "n": 337,
+      "median": 0.203242,
+      "p95": 0.965945,
+      "max": 1.397214,
+      "mean": 0.3097242551928785,
+      "sum": 104.37707400000005
+     },
+     "queries": 0,
+     "limit_hit": 0,
+     "limit_why": {},
+     "query_ms": {
+      "n": 0
+     },
+     "pairs_with_limit_hit": 0
+    }
+   },
+   "meta": {
+    "setting": "prog/g6",
+    "jobs": 8,
+    "pairs": 5164,
+    "replayed": 5154,
+    "verdict_same": 5154,
+    "host": "csp235",
+    "cpu": "x86_64",
+    "loadavg_end": [
+     9.50927734375,
+     10.89990234375,
+     12.2607421875
+    ],
+    "git": {
+     "commit": "1b2398a908f65ba16d0a8b60c1c7ec1b79f315d4",
+     "dirty": true
+    },
+    "wall_s": 207.4
+   },
+   "by_decider": {
+    "symbolic checks": {
+     "n": 4817,
+     "median": 0.05094697140157223,
+     "p95": 1.4960432276129723,
+     "max": 4.27127399854362,
+     "mean": 0.288426551303927,
+     "sum": 1389.3506976310164
+    },
+    "execution check": {
+     "n": 337,
+     "median": 0.5071758311241865,
+     "p95": 1.9805041179060936,
+     "max": 4.886586071923375,
+     "mean": 0.7617319670315136,
+     "sum": 256.70367288962007
+    }
+   }
+  }
+ }
+}

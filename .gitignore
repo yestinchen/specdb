@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+/.release-backup/
+/data/*
+!/data/benchmarks/
+!/data/results/
+tools/

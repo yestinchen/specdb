@@ -1,0 +1,335 @@
+{
+ "depth": {
+  "2": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.019,
+   "max_s": 0.032
+  },
+  "4": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.026,
+   "max_s": 0.054
+  },
+  "8": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.056,
+   "max_s": 0.318
+  },
+  "16": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.277,
+   "max_s": 0.611
+  }
+ },
+ "length": {
+  "1": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.014,
+   "max_s": 0.046
+  },
+  "2": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "execution check": 5,
+    "program_symbolic": 5
+   },
+   "wrong": 0,
+   "median_s": 0.159,
+   "max_s": 0.447
+  },
+  "4": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 6,
+    "execution check": 4
+   },
+   "wrong": 0,
+   "median_s": 0.07,
+   "max_s": 0.885
+  },
+  "8": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "execution check": 5,
+    "program_symbolic": 5
+   },
+   "wrong": 0,
+   "median_s": 0.556,
+   "max_s": 1.788
+  },
+  "16": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "execution check": 5,
+    "program_symbolic": 5
+   },
+   "wrong": 0,
+   "median_s": 1.944,
+   "max_s": 4.165
+  }
+ },
+ "predicate": {
+  "1": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.013,
+   "max_s": 0.021
+  },
+  "2": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.014,
+   "max_s": 0.025
+  },
+  "4": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.016,
+   "max_s": 0.019
+  },
+  "8": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.017,
+   "max_s": 0.03
+  },
+  "16": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.028,
+   "max_s": 0.046
+  },
+  "17": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "contract_not_lifted": 10
+   },
+   "wrong": 5,
+   "median_s": 0.002,
+   "max_s": 0.004
+  }
+ },
+ "subquery_in_and": {
+  "1": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "contract_not_lifted": 10
+   },
+   "wrong": 5,
+   "median_s": 0.001,
+   "max_s": 0.001
+  },
+  "2": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "contract_not_lifted": 10
+   },
+   "wrong": 5,
+   "median_s": 0.001,
+   "max_s": 0.001
+  },
+  "4": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "contract_not_lifted": 10
+   },
+   "wrong": 5,
+   "median_s": 0.001,
+   "max_s": 0.001
+  }
+ },
+ "subquery_scalar": {
+  "1": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 5,
+    "program_bounded_witness": 5
+   },
+   "wrong": 0,
+   "median_s": 0.033,
+   "max_s": 0.09
+  },
+  "2": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 5,
+    "program_bounded_witness": 5
+   },
+   "wrong": 0,
+   "median_s": 0.044,
+   "max_s": 0.118
+  },
+  "4": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 5,
+    "program_bounded_witness": 5
+   },
+   "wrong": 0,
+   "median_s": 0.06,
+   "max_s": 0.096
+  }
+ },
+ "tables": {
+  "1": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "execution check": 5,
+    "program_symbolic": 5
+   },
+   "wrong": 0,
+   "median_s": 0.259,
+   "max_s": 0.532
+  },
+  "2": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "execution check": 5,
+    "program_symbolic": 5
+   },
+   "wrong": 0,
+   "median_s": 0.319,
+   "max_s": 1.066
+  },
+  "4": {
+   "pairs": 10,
+   "labels": {
+    "faithful": 5,
+    "unfaithful": 5
+   },
+   "decided_by": {
+    "program_symbolic": 10
+   },
+   "wrong": 0,
+   "median_s": 0.027,
+   "max_s": 0.038
+  }
+ }
+}

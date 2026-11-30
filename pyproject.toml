@@ -1,0 +1,9 @@
+[project]
+name = "specdb"
+version = "1.0.0"
+description = "Check SQL writes against request contracts"
+requires-python = ">=3.11"
+dependencies = ["sqlglot==26.33.0", "z3-solver==4.16.0"]
+
+[tool.setuptools.packages.find]
+include = ["specdb*"]

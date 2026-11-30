@@ -1,0 +1,9 @@
+name: specdb
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - sqlglot==26.33.0
+      - z3-solver==4.16.0

@@ -1,0 +1,180 @@
+{
+  "protocol": "plan/209",
+  "setting": "end-to-end",
+  "time_model": "Qwen3.5-9B",
+  "money_model": "gpt-6-luna",
+  "extraction_accounting": "once_per_candidate_pair",
+  "time_statistic": "estimated mean seconds per pair, including one full extraction where required",
+  "money_unit": "US dollars per 10000 pairs",
+  "price_per_million_tokens": {
+    "input": 0.1,
+    "output": 0.5
+  },
+  "sources": [
+    "p199_cost.json",
+    "p209_checker_time.json",
+    "p215_review_cost.json"
+  ],
+  "datasets": {
+    "bench": {
+      "pairs": 9850,
+      "measured_model_requests": 62,
+      "checker_pairs": 9828,
+      "extraction_mean_s_per_pair": 1.392855417163622,
+      "extraction_model_cost_per_10000_pairs": 2.1649032258064516,
+      "model_jobs": 1,
+      "checker_jobs": 8,
+      "methods": {
+        "exact": {
+          "comparison_mean_s": 0.016801685184961366,
+          "extraction_calls_per_pair": 1,
+          "extraction_mean_s": 1.392855417163622,
+          "overall_mean_s": 1.4096571023485833,
+          "comparison_model_cost_per_10000_pairs": 0.0,
+          "model_cost_per_10000_pairs": 2.1649032258064516
+        },
+        "execution": {
+          "comparison_mean_s": 0.01812205670942222,
+          "extraction_calls_per_pair": 1,
+          "extraction_mean_s": 1.392855417163622,
+          "overall_mean_s": 1.4109774738730443,
+          "comparison_model_cost_per_10000_pairs": 0.0,
+          "model_cost_per_10000_pairs": 2.1649032258064516
+        },
+        "judge_shown": {
+          "comparison_mean_s": 0.25156574026351014,
+          "extraction_calls_per_pair": 1,
+          "extraction_mean_s": 1.392855417163622,
+          "overall_mean_s": 1.6444211574271321,
+          "comparison_model_cost_per_10000_pairs": 1.0706129032258065,
+          "model_cost_per_10000_pairs": 3.2355161290322583
+        },
+        "direct": {
+          "comparison_mean_s": 0.2543025193135104,
+          "extraction_calls_per_pair": 0,
+          "extraction_mean_s": 0.0,
+          "overall_mean_s": 0.2543025193135104,
+          "comparison_model_cost_per_10000_pairs": 1.1091451612903225,
+          "model_cost_per_10000_pairs": 1.1091451612903225
+        },
+        "write_then_judge": {
+          "comparison_mean_s": 13.144862497826256,
+          "extraction_calls_per_pair": 0,
+          "extraction_mean_s": 0.0,
+          "overall_mean_s": 13.144862497826256,
+          "comparison_model_cost_per_10000_pairs": 1.921258064516129,
+          "model_cost_per_10000_pairs": 1.921258064516129
+        },
+        "specdb": {
+          "comparison_mean_s": 0.13937119455283337,
+          "extraction_calls_per_pair": 1,
+          "extraction_mean_s": 1.392855417163622,
+          "overall_mean_s": 1.5322266117164554,
+          "comparison_model_cost_per_10000_pairs": 0.0,
+          "model_cost_per_10000_pairs": 2.1649032258064516
+        },
+        "constructed": {
+          "comparison_mean_s": 0.4282870652574685,
+          "comparison_model_cost_per_10000_pairs": 0
+        },
+        "majority": {
+          "overall_mean_s": 22.686911177824342,
+          "model_cost_per_10000_pairs": 2.3585967741935483
+        },
+        "round_trip": {
+          "overall_mean_s": 24.497532258064517,
+          "model_cost_per_10000_pairs": 2.8148387096774194
+        },
+        "verieql": {
+          "comparison_mean_s": 1.0618978785951771,
+          "comparison_model_cost_per_10000_pairs": 0
+        }
+      },
+      "specdb_time_components_s": {
+        "extraction": 1.392855417163622,
+        "symbolic": 0.1344481273977662,
+        "execution": 0.004923067155067153
+      }
+    },
+    "prog": {
+      "pairs": 5164,
+      "measured_model_requests": 64,
+      "checker_pairs": 5153,
+      "extraction_mean_s_per_pair": 2.223781287757447,
+      "extraction_model_cost_per_10000_pairs": 1.51134375,
+      "model_jobs": 1,
+      "checker_jobs": 8,
+      "methods": {
+        "exact": {
+          "comparison_mean_s": 0.03487618252984248,
+          "extraction_calls_per_pair": 1,
+          "extraction_mean_s": 2.223781287757447,
+          "overall_mean_s": 2.2586574702872895,
+          "comparison_model_cost_per_10000_pairs": 0.0,
+          "model_cost_per_10000_pairs": 1.51134375
+        },
+        "execution": {
+          "comparison_mean_s": 0.14022709929849952,
+          "extraction_calls_per_pair": 1,
+          "extraction_mean_s": 2.223781287757447,
+          "overall_mean_s": 2.3640083870559465,
+          "comparison_model_cost_per_10000_pairs": 0.0,
+          "model_cost_per_10000_pairs": 1.51134375
+        },
+        "judge_shown": {
+          "comparison_mean_s": 0.26489793331711553,
+          "extraction_calls_per_pair": 1,
+          "extraction_mean_s": 2.223781287757447,
+          "overall_mean_s": 2.4886792210745625,
+          "comparison_model_cost_per_10000_pairs": 1.5606718749999997,
+          "model_cost_per_10000_pairs": 3.0720156249999997
+        },
+        "direct": {
+          "comparison_mean_s": 0.26275864598574117,
+          "extraction_calls_per_pair": 0,
+          "extraction_mean_s": 0.0,
+          "overall_mean_s": 0.26275864598574117,
+          "comparison_model_cost_per_10000_pairs": 1.5702968750000004,
+          "model_cost_per_10000_pairs": 1.5702968750000004
+        },
+        "write_then_judge": {
+          "comparison_mean_s": 22.075021419121185,
+          "extraction_calls_per_pair": 0,
+          "extraction_mean_s": 0.0,
+          "overall_mean_s": 22.075021419121185,
+          "comparison_model_cost_per_10000_pairs": 4.130640625,
+          "model_cost_per_10000_pairs": 4.130640625
+        },
+        "specdb": {
+          "comparison_mean_s": 0.3150674640165789,
+          "extraction_calls_per_pair": 1,
+          "extraction_mean_s": 2.223781287757447,
+          "overall_mean_s": 2.538848751774026,
+          "comparison_model_cost_per_10000_pairs": 0.0,
+          "model_cost_per_10000_pairs": 1.51134375
+        },
+        "constructed": {
+          "comparison_mean_s": 0.4892701636417769,
+          "comparison_model_cost_per_10000_pairs": 0
+        },
+        "majority": {
+          "overall_mean_s": 25.746511909964493,
+          "model_cost_per_10000_pairs": 3.2866874999999998
+        },
+        "round_trip": {
+          "overall_mean_s": 38.79059375,
+          "model_cost_per_10000_pairs": 4.039375
+        },
+        "verieql": {
+          "comparison_mean_s": 1.1804255292809103,
+          "comparison_model_cost_per_10000_pairs": 0
+        }
+      },
+      "specdb_time_components_s": {
+        "extraction": 2.223781287757447,
+        "symbolic": 0.294125772186577,
+        "execution": 0.020941691830001944
+      }
+    }
+  }
+}
